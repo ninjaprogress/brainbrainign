@@ -1,0 +1,15 @@
+{
+  "name": "cortex-second-brain",
+  "version": "1.4.0",
+  "private": true,
+  "description": "CORTEX — local-first, installable second brain with Google Drive sync.",
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "validate": "node scripts/validate.mjs",
+    "check": "npm run validate && npm run build",
+    "serve": "python -m http.server 5173 -d dist"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}

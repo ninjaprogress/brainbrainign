@@ -1,0 +1,12 @@
+CORTEX — UPLOAD THIS FOLDER TO GITHUB
+
+1. Extract CORTEX-GITHUB-NETLIFY-READY.zip
+2. Open the extracted CORTEX-GITHUB-NETLIFY-READY folder.
+3. Upload EVERYTHING INSIDE IT to the root of your GitHub repository.
+4. Do not upload older CORTEX V0/V1 folders into the same repo.
+5. Connect that repo to Netlify.
+6. In Netlify set GOOGLE_OAUTH_CLIENT_ID once.
+7. Deploy.
+
+Product name inside the app: CORTEX
+Public Netlify slug can be: neuralcortex

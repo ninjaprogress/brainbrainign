@@ -1,0 +1,74 @@
+{
+  "id": "/",
+  "name": "CORTEX",
+  "short_name": "CORTEX",
+  "description": "A private, connected second brain with voice, graph and Google Drive sync.",
+  "start_url": "/?source=pwa",
+  "scope": "/",
+  "display": "standalone",
+  "display_override": [
+    "window-controls-overlay",
+    "standalone",
+    "minimal-ui"
+  ],
+  "background_color": "#090a0f",
+  "theme_color": "#090a0f",
+  "orientation": "any",
+  "categories": [
+    "productivity",
+    "education",
+    "utilities"
+  ],
+  "icons": [
+    {
+      "src": "/assets/icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/assets/icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/assets/icons/maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "Quick capture",
+      "short_name": "Capture",
+      "url": "/?action=capture"
+    },
+    {
+      "name": "Voice command",
+      "short_name": "Voice",
+      "url": "/?action=voice"
+    },
+    {
+      "name": "Ask CORTEX",
+      "short_name": "Ask",
+      "url": "/?view=ask"
+    },
+    {
+      "name": "Knowledge graph",
+      "short_name": "Graph",
+      "url": "/?view=graph"
+    }
+  ],
+  "share_target": {
+    "action": "/?action=share",
+    "method": "GET",
+    "enctype": "application/x-www-form-urlencoded",
+    "params": {
+      "title": "title",
+      "text": "text",
+      "url": "url"
+    }
+  }
+}
